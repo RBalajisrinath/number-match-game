@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# React Native / Metro
+.metro-health-check*
+*.bundle
+*.jsbundle
+
+# Android
+android/app/build/
+android/build/
+android/.gradle/
+android/.idea/
+*.aab
+local.properties
+
+# iOS
+ios/Pods/
+ios/build/
+*.xcworkspace
+*.xcuserdata
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+npm-debug.log*
