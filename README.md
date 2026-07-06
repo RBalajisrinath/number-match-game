@@ -6,9 +6,23 @@ A deterministic Number Match puzzle game built with **React Native (0.73.6)**. N
 
 ## Quick Start
 
-```bash
+**Pre-built APK**: `release/app-debug.apk` — install directly on Android.
+
+**Build from source (PowerShell, no Android Studio required):**
+
+```powershell
+$env:JAVA_HOME = "C:\tools\jdk-17.0.2"
+$env:ANDROID_HOME = "$env:LOCALAPPDATA\Android\Sdk"
+
 npm install
-cd android && gradlew assembleDebug
+npx react-native bundle --platform android --dev false --entry-file index.js --bundle-output android/app/src/main/assets/index.android.bundle --assets-dest android/app/src/main/res
+cd android
+.\gradlew.bat assembleDebug
+```
+
+Or run the build script:
+```powershell
+.\build.ps1
 ```
 
 APK output: `android/app/build/outputs/apk/debug/app-debug.apk`
